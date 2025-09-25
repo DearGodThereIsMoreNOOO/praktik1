@@ -1,0 +1,14 @@
+C:\Users\user\Documents\3-ИСП9-34\Нитакуся и Бебр\pepepopo\bin\Debug\net7.0\pepepopo.exe
+C:\Users\user\Documents\3-ИСП9-34\Нитакуся и Бебр\pepepopo\bin\Debug\net7.0\pepepopo.deps.json
+C:\Users\user\Documents\3-ИСП9-34\Нитакуся и Бебр\pepepopo\bin\Debug\net7.0\pepepopo.runtimeconfig.json
+C:\Users\user\Documents\3-ИСП9-34\Нитакуся и Бебр\pepepopo\bin\Debug\net7.0\pepepopo.dll
+C:\Users\user\Documents\3-ИСП9-34\Нитакуся и Бебр\pepepopo\bin\Debug\net7.0\pepepopo.pdb
+C:\Users\user\Documents\3-ИСП9-34\Нитакуся и Бебр\pepepopo\obj\Debug\net7.0\pepepopo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\3-ИСП9-34\Нитакуся и Бебр\pepepopo\obj\Debug\net7.0\pepepopo.AssemblyInfoInputs.cache
+C:\Users\user\Documents\3-ИСП9-34\Нитакуся и Бебр\pepepopo\obj\Debug\net7.0\pepepopo.AssemblyInfo.cs
+C:\Users\user\Documents\3-ИСП9-34\Нитакуся и Бебр\pepepopo\obj\Debug\net7.0\pepepopo.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\3-ИСП9-34\Нитакуся и Бебр\pepepopo\obj\Debug\net7.0\pepepopo.dll
+C:\Users\user\Documents\3-ИСП9-34\Нитакуся и Бебр\pepepopo\obj\Debug\net7.0\refint\pepepopo.dll
+C:\Users\user\Documents\3-ИСП9-34\Нитакуся и Бебр\pepepopo\obj\Debug\net7.0\pepepopo.pdb
+C:\Users\user\Documents\3-ИСП9-34\Нитакуся и Бебр\pepepopo\obj\Debug\net7.0\pepepopo.genruntimeconfig.cache
+C:\Users\user\Documents\3-ИСП9-34\Нитакуся и Бебр\pepepopo\obj\Debug\net7.0\ref\pepepopo.dll
